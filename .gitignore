@@ -1,0 +1,14 @@
+# OS junk
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Logs and local artifacts
+*.log
+*.zip
+*.tmp
+dsh-backups/
+
+# Editor
+.vscode/
+.idea/
